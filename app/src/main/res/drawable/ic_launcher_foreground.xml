@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Planet with a tilted ring (same mark as the home page). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Back half of the ring -->
+    <group android:rotation="-28" android:pivotX="54" android:pivotY="54">
+        <path android:strokeWidth="4" android:strokeLineCap="round" android:strokeColor="#8E6BFF"
+            android:pathData="M28,54 A26,10 0 0,1 80,54" />
+    </group>
+    <!-- Planet -->
+    <path android:pathData="M54,54 m-15,0 a15,15 0 1,0 30,0 a15,15 0 1,0 -30,0">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="40" android:startY="40"
+                android:endX="68" android:endY="68"
+                android:startColor="#B79CFF" android:endColor="#6D3FF0" />
+        </aapt:attr>
+    </path>
+    <!-- Front half of the ring -->
+    <group android:rotation="-28" android:pivotX="54" android:pivotY="54">
+        <path android:strokeWidth="4" android:strokeLineCap="round" android:strokeColor="#A98BFF"
+            android:pathData="M28,54 A26,10 0 0,0 80,54" />
+    </group>
+</vector>

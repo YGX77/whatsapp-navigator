@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Default platform behaviour: system CAs only, no user-added CAs trusted for the
+     app's own traffic. WebView handles page TLS itself; plain-HTTP pages stay
+     allowed in WebView (shown as "Not secure"), like any browser. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>
